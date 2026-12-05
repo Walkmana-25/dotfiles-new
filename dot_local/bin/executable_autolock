@@ -1,0 +1,2 @@
+#!/bin/bash
+pgrep -xa sddm-helper | grep -q -- "--autologin" && loginctl lock-session
