@@ -8,10 +8,12 @@ USER="yuuta"
 HOST="localhost"
 PORT="22222"
 
+MYHOST=$(uname -n)
+
 
 
 # VS Code Remote用のURIを構築
-VSCODE_URI="vscode-remote://ssh-remote+workstation/${CURRENT_DIR}"
+VSCODE_URI="vscode-remote://ssh-remote+${MYHOST}/${CURRENT_DIR}"
 
 # SSHコマンドを実行
 echo "🚀 Connecting to ${USER}@${HOST}:${PORT}..."
