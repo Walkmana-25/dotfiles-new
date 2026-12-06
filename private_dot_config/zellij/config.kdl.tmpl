@@ -431,8 +431,8 @@ default_shell "fish"
 // Examples:
 //
 // copy_command "xclip -selection clipboard" // x11
-{{- $clipboardCommand := printf "%s/.local/bin/wl-copy" .chezmoi.homeDir }}
-copy_command "{{ $clipboardCommand }}"    // portable pbcopy / wl-copy / xclip / xsel wrapper
+// Ghostty natively supports OSC 52, so leave copy_command unset to use OSC 52.
+// copy_command "wl-copy"                    // wayland
 // copy_command "pbcopy"                     // osx
 // 
 // copy_command "pbcopy"
