@@ -21,16 +21,7 @@ keybinds clear-defaults=true {
             }
             SwitchToMode "locked"
         }
-        bind "Ctrl f" {
-            LaunchOrFocusPlugin "room" {
-                floating true
-                move_to_focused_tab true
-            }
-            SwitchToMode "locked"
-        }
         bind "Ctrl h" { GoToPreviousTab; }
-        bind "Ctrl j" { GoToNextTab; }
-        bind "Ctrl k" { GoToPreviousTab; }
         bind "Ctrl l" { GoToNextTab; }
         bind "?" {
             LaunchOrFocusPlugin "forgot" {
@@ -195,27 +186,6 @@ keybinds clear-defaults=true {
             SwitchToMode "locked"
         }
     }
-    shared_among "normal" "locked" {
-        bind "Alt left" { MoveFocusOrTab "left"; }
-        bind "Alt down" { MoveFocus "down"; }
-        bind "Alt up" { MoveFocus "up"; }
-        bind "Alt right" { MoveFocusOrTab "right"; }
-        bind "Alt +" { Resize "Increase"; }
-        bind "Alt -" { Resize "Decrease"; }
-        bind "Alt =" { Resize "Increase"; }
-        bind "Alt [" { PreviousSwapLayout; }
-        bind "Alt ]" { NextSwapLayout; }
-        bind "Alt f" { ToggleFloatingPanes; }
-        bind "Alt h" { MoveFocusOrTab "left"; }
-        bind "Alt i" { MoveTab "left"; }
-        bind "Alt j" { MoveFocus "down"; }
-        bind "Alt k" { MoveFocus "up"; }
-        bind "Alt l" { MoveFocusOrTab "right"; }
-        bind "Alt n" { NewPane; }
-        bind "Alt o" { MoveTab "right"; }
-        bind "Alt p" { TogglePaneInGroup; }
-        bind "Alt Shift p" { ToggleGroupMarking; }
-    }
     shared_except "locked" "renametab" "renamepane" {
         bind "Ctrl n" { SwitchToMode "locked"; }
         bind "Ctrl q" { Quit; }
@@ -291,7 +261,6 @@ plugins {
     }
     forgot location="https://github.com/karimould/zellij-forgot/releases/latest/download/zellij_forgot.wasm"
     plugin-manager location="zellij:plugin-manager"
-    room location="https://github.com/rvcas/room/releases/latest/download/room.wasm"
     session-manager location="zellij:session-manager"
     status-bar location="zellij:status-bar"
     strider location="zellij:strider"

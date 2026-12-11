@@ -1,8 +1,19 @@
 layout {
     pane size=1 borderless=true {
-        plugin location="compact-bar" {
-            tooltip "Alt ,"
-        }
+        plugin location="compact-bar"
     }
     pane
+    pane size=1 borderless=true {
+        plugin location="file:~/.config/zellij/plugins/zjhints.wasm" {
+            show_mode          false
+            hide_in_base_mode  false
+            collapse_when_empty false
+            mouse              true
+            discover_hints     false
+            direction_keys     "arrows"
+            format_theme       "plain"
+            mod_alias_ctrl     "^"
+            drop_indicator     "#[fg=#7aa2f7,bold]… "
+        }
+    }
 }
